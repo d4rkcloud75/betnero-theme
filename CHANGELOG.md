@@ -1,5 +1,8 @@
 # Changelog tema Betnero
 
+## 0.10.14
+- Articoli: testata alta 160 px su desktop, con immagine a tutta altezza a destra; su mobile testi più piccoli e immagine intera da 150 px accanto al titolo.
+
 ## 0.10.13
 - Articoli: testata compatta, circa un terzo dell'altezza. Titolo e dati a sinistra, immagine piccola a destra (anche su mobile).
 
