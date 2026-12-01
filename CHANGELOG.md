@@ -1,5 +1,8 @@
 # Changelog tema Betnero
 
+## 0.10.15
+- Mobile, utenti collegati: l'header resta attaccato in cima alla pagina (prima scendeva di 46 px lasciando vedere il contenuto sopra).
+
 ## 0.10.14
 - Articoli: testata alta 160 px su desktop, con immagine a tutta altezza a destra; su mobile testi più piccoli e immagine intera da 150 px accanto al titolo.
 

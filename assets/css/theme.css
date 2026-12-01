@@ -324,6 +324,8 @@
 .wp-site-blocks > header.wp-block-template-part { position: sticky; top: 0; z-index: 60; }
 .admin-bar .wp-site-blocks > header.wp-block-template-part { top: 32px; }
 @media (max-width: 782px) { .admin-bar .wp-site-blocks > header.wp-block-template-part { top: 46px; } }
+/* 0.10.15: sotto i 600px la barra di amministrazione scorre via con la pagina: l'header deve stare a 0, altrimenti resta un buco sopra */
+@media (max-width: 600px) { .admin-bar .wp-site-blocks > header.wp-block-template-part, .admin-bar .bn-header { top: 0; } }
 .wp-site-blocks > header.wp-block-template-part .bn-header { position: relative; top: auto; }
 
 /* Header mobile e tablet (0.10.1: fino a 1099px): menu a sinistra, logo al centro, cerca a destra; la ricerca si apre sotto l'header */
