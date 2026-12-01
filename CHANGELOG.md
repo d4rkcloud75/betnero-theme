@@ -1,5 +1,8 @@
 # Changelog tema Betnero
 
+## 0.10.13
+- Articoli: testata compatta, circa un terzo dell'altezza. Titolo e dati a sinistra, immagine piccola a destra (anche su mobile).
+
 ## 0.10.12
 - Menu mobile: le voci con HTML nel titolo (es. il colore di "Calcolatore di Rischio") mostrano solo il testo.
 

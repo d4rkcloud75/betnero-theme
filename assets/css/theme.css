@@ -816,3 +816,17 @@ html:not(.bn-dr-fail) .bn-nav .wp-block-navigation__responsive-container.is-menu
 .wp-block-post-content h6 i[style*="color"],
 .wp-block-post-content h6 mark[style*="color"],
 .wp-block-post-content h6 font[color] { color: inherit !important; }
+
+/* 0.10.13: testata degli articoli compatta. Testi a sinistra, immagine piccola a destra, anche su mobile */
+body.single .bn-hero { padding-top: 14px !important; padding-bottom: 14px !important; }
+body.single .bn-hero .wp-block-columns { flex-wrap: nowrap !important; gap: 20px !important; align-items: center; margin: 0; }
+body.single .bn-hero .wp-block-columns > .wp-block-column:first-child { flex: 1 1 auto !important; min-width: 0; width: auto; }
+body.single .bn-hero .wp-block-columns > .wp-block-column:last-child { flex: 0 0 160px !important; width: 160px; }
+body.single .bn-hero .wp-block-post-title { font-size: 24px; line-height: 1.25; }
+body.single .bn-hero .bn-meta { margin-top: 6px; }
+body.single .bn-hero .wp-block-post-featured-image { margin: 0; }
+body.single .bn-main { padding-top: 12px !important; }
+@media (max-width: 781px) {
+	body.single .bn-hero .wp-block-columns > .wp-block-column:last-child { flex-basis: 96px !important; width: 96px; }
+	body.single .bn-hero .wp-block-post-title { font-size: 19px; }
+}
