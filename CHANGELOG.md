@@ -1,5 +1,9 @@
 # Changelog tema Betnero
 
+## 0.10.16
+
+- Riga autore (bn-byline): allineata al testo della pagina. Il margine laterale a 0 la spostava a sinistra rispetto all'H1.
+
 ## 0.10.15
 - Mobile, utenti collegati: l'header resta attaccato in cima alla pagina (prima scendeva di 46 px lasciando vedere il contenuto sopra).
 
