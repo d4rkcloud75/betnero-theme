@@ -397,10 +397,10 @@
 	.bn-mbar a { display: flex; flex-direction: column; align-items: center; gap: 3px; text-decoration: none; color: var(--wp--preset--color--ink); font-size: 10.5px; font-weight: 700; line-height: 1.1; }
 	.bn-mbar img { width: 28px; height: 28px; object-fit: contain; }
 	.bn-mbar a[aria-current="page"] { color: var(--wp--preset--color--primary-text); }
-	body:has(.bn-mbar) { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
-	body:has(.bn-mbar) .bn-totop { bottom: calc(76px + env(safe-area-inset-bottom)); }
+	body:has(.bn-mbar) { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
+	body:has(.bn-mbar) .bn-totop { bottom: calc(80px + env(safe-area-inset-bottom)); }
 	.bn-totop { right: 12px; }
-	body:has(.bn-mbar) .bnb-bar { bottom: calc(62px + env(safe-area-inset-bottom)) !important; }
+	body:has(.bn-mbar) .bnb-bar { bottom: calc(66px + env(safe-area-inset-bottom)) !important; }
 }
 
 /* 0.6.2: totop sopra la barra "Vai al sito" quando c'e' */
@@ -615,7 +615,7 @@ html:not(.bn-dr-fail) .bn-nav .wp-block-navigation__responsive-container.is-menu
 
 /* Menu veloce: icone a linea piu' piccole nei colori del logo */
 @media (max-width: 781px) {
-	.bn-mbar { padding: 5px 0 calc(5px + env(safe-area-inset-bottom)); }
+	.bn-mbar { padding: 9px 0 calc(5px + env(safe-area-inset-bottom)); /* 0.10.17: piu' aria sopra le icone */ }
 	.bn-mbar a { gap: 2px; color: var(--wp--preset--color--navy) !important; font-size: 10px; font-weight: 700; }
 	.bn-mbar svg { width: 21px; height: 21px; color: var(--wp--preset--color--navy); }
 	.bn-mbar a[aria-current="page"], .bn-mbar a[aria-current="page"] svg { color: var(--wp--preset--color--primary) !important; }

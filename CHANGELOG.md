@@ -1,5 +1,9 @@
 # Changelog tema Betnero
 
+## 0.10.17
+
+- Barra icone in basso da telefono: piu' spazio sopra le icone (non sono piu' attaccate al bordo).
+
 ## 0.10.16
 
 - Riga autore (bn-byline): allineata al testo della pagina. Il margine laterale a 0 la spostava a sinistra rispetto all'H1.
