@@ -46,6 +46,6 @@ add_filter( 'query_loop_block_query_vars', function ( $query, $block ) {
 	$query['post__in']   = $ids ? $ids : array( 0 );
 	$query['orderby']    = 'date';
 	$query['order']      = 'DESC';
-	unset( $query['tax_query'] );
+	// 0.10.18: il filtro per tag o categoria scelto nel blocco resta valido (prima veniva tolto: segnalazione di Francesco dell'11/12).
 	return $query;
 }, 10, 2 );

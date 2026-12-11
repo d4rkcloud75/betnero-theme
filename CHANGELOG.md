@@ -1,5 +1,9 @@
 # Changelog tema Betnero
 
+## 0.10.18
+
+- Query Loop dell'Academy (classe bn-academy-query): rispetta il tag o la categoria scelti nel blocco. Prima il filtro veniva tolto e uscivano sempre le ultime pagine dell'Academy.
+
 ## 0.10.17
 
 - Barra icone in basso da telefono: piu' spazio sopra le icone (non sono piu' attaccate al bordo).
