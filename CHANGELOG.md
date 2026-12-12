@@ -1,5 +1,10 @@
 # Changelog tema Betnero
 
+
+## 0.10.19
+
+- Menu laterale da telefono sopra la barra dell'offerta in basso e al pulsante Schedina: prima la barra copriva il fondo del menu.
+
 ## 0.10.18
 
 - Query Loop dell'Academy (classe bn-academy-query): rispetta il tag o la categoria scelti nel blocco. Prima il filtro veniva tolto e uscivano sempre le ultime pagine dell'Academy.

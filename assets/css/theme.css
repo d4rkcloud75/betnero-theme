@@ -567,7 +567,7 @@
 /* ==========================================================
    0.8.2: menu mobile a pannello e menu veloce con icone a linea
    ========================================================== */
-.bn-drawer { position: fixed; inset: 0; z-index: 100; }
+.bn-drawer { position: fixed; inset: 0; z-index: 10000; } /* 0.10.19: sopra la barra dell'offerta (9990) e alla Schedina (9995) */
 .bn-drawer[hidden] { display: none; }
 .bn-dr-dim { position: absolute; inset: 0; background: rgba(10,18,34,.55); opacity: 0; transition: opacity .3s ease; -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); }
 .bn-dr-panel { position: absolute; top: 0; left: 0; bottom: 0; width: min(78vw, 360px); background: #fff; display: flex; flex-direction: column; border-radius: 0 22px 22px 0; box-shadow: 12px 0 40px rgba(10,18,34,.25); transform: translateX(-104%); transition: transform .3s cubic-bezier(.2,.7,.2,1); overflow: hidden; }
