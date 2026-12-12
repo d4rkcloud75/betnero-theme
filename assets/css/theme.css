@@ -574,6 +574,8 @@
 .bn-drawer.is-open .bn-dr-dim { opacity: 1; }
 .bn-drawer.is-open .bn-dr-panel { transform: none; }
 .admin-bar .bn-dr-panel { top: 46px; }
+/* 0.10.20: da telefono la barra di WordPress scorre via con la pagina: il menu parte dall'alto e la barra si nasconde finche' il menu e' aperto */
+@media (max-width: 600px) { .admin-bar .bn-dr-panel { top: 0; } html.bn-dr-lock #wpadminbar { display: none; } }
 html.bn-dr-lock, html.bn-dr-lock body { overflow: hidden; }
 .bn-dr-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 16px 12px; }
 .bn-dr-head .custom-logo-link img, .bn-dr-head img { height: 26px; width: auto; display: block; }

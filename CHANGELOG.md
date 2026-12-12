@@ -1,6 +1,11 @@
 # Changelog tema Betnero
 
 
+
+## 0.10.20
+
+- Menu laterale da telefono con l'utente collegato: niente piu' spazio vuoto in alto dopo aver scorso la pagina (la barra di WordPress scorre via; si nasconde mentre il menu e' aperto).
+
 ## 0.10.19
 
 - Menu laterale da telefono sopra la barra dell'offerta in basso e al pulsante Schedina: prima la barra copriva il fondo del menu.
