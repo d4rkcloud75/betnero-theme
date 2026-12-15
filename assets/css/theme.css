@@ -387,7 +387,8 @@
 
 /* 0.6.1: barra icone fissa in basso (mobile) e pulsante "torna su" */
 .bn-mbar { display: none; }
-.bn-totop { position: fixed; right: 16px; bottom: 24px; z-index: 70; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--wp--preset--color--primary); color: #fff; display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 18px rgba(10,40,70,.25); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s ease, transform .25s ease, background .2s ease; }
+.bn-totop { position: fixed; right: 16px; bottom: 24px; z-index: 70; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--wp--preset--color--primary); color: #fff; display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 18px rgba(10,40,70,.25); opacity: 0; transform: translateY(12px); pointer-events: none; transition: opacity .25s ease, transform .25s ease, background .2s ease; }
+/* 0.10.21: padding 0, il reset dei pulsanti (8px 16px) spostava la freccia a destra */
 .bn-totop.is-on { opacity: 1; transform: none; pointer-events: auto; }
 .bn-totop:hover { background: var(--wp--preset--color--accent); }
 /* Il vecchio popup Elementor della barra icone non serve piu' */

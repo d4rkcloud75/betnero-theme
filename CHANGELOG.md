@@ -2,6 +2,9 @@
 
 
 
+## 0.10.21
+- Pulsante "torna su": freccia centrata nel cerchio (prima era spostata a destra dal margine interno dei pulsanti).
+
 ## 0.10.20
 
 - Menu laterale da telefono con l'utente collegato: niente piu' spazio vuoto in alto dopo aver scorso la pagina (la barra di WordPress scorre via; si nasconde mentre il menu e' aperto).
