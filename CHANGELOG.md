@@ -2,6 +2,9 @@
 
 
 
+## 0.10.22
+- Solo numero di versione: nuovo indirizzo del CSS, perche' Cloudflare aveva in memoria la copia vecchia sotto 0.10.21.
+
 ## 0.10.21
 - Pulsante "torna su": freccia centrata nel cerchio (prima era spostata a destra dal margine interno dei pulsanti).
 
