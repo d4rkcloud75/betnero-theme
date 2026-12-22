@@ -843,3 +843,13 @@ body.single .bn-main { padding-top: 12px !important; }
 	body.single .bn-hero .wp-block-post-title { font-size: 16px !important; }
 	body.single .bn-hero .bn-meta { font-size: 12px !important; gap: 2px 10px !important; }
 }
+
+/* 0.10.23 (Carmelo, proposta B): testata delle pagine molto piu' bassa. Su desktop titolo e autore sulla stessa riga.
+   Solo le testate senza immagine: quelle con l'immagine restano com'erano. */
+body .bn-ph:not(:has(.wp-block-image)) { padding-top: 12px !important; padding-bottom: 12px !important; }
+.bn-ph:not(:has(.wp-block-image)) .bn-bc { font-size: 12px; margin-bottom: 2px !important; }
+.bn-ph:not(:has(.wp-block-image)) .bn-ph-cols > .wp-block-column { flex-basis: 100% !important; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 16px; }
+.bn-ph:not(:has(.wp-block-image)) .bn-ph-cols > .wp-block-column > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+.bn-ph:not(:has(.wp-block-image)) h1.bn-ph-title { font-size: 22px !important; line-height: 1.25; margin: 0 !important; }
+.bn-ph:not(:has(.wp-block-image)) .bn-byline { font-size: 12px; opacity: .85; }
+.bn-ph:not(:has(.wp-block-image)) .bn-ph-lead { flex-basis: 100%; font-size: 14px; margin-top: 4px !important; }

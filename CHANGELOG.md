@@ -2,6 +2,10 @@
 
 
 
+## 0.10.23
+
+- Testata delle pagine (proposta B): molto piu' bassa, su desktop titolo e autore sulla stessa riga. Le testate con immagine restano com'erano.
+
 ## 0.10.22
 - Solo numero di versione: nuovo indirizzo del CSS, perche' Cloudflare aveva in memoria la copia vecchia sotto 0.10.21.
 
