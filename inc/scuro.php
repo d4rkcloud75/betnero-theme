@@ -1,6 +1,7 @@
 <?php
 /**
  * Modalita' scura (0.11.0): pulsante sole/luna accanto alla ricerca.
+ * 0.11.1: solo per gli utenti loggati, in prova; per aprirla a tutti togliere i due controlli is_user_logged_in().
  * Il sito parte sempre chiaro; la scelta resta nel browser (localStorage "bn_tema").
  * I CSS scuri li scarica solo chi usa lo scuro. Si generano con tools/scuro.py di betnero-core.
  *
@@ -17,6 +18,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  * di stile deve bloccare il disegno della pagina in tutti i browser.
  */
 add_action( 'wp_head', function () {
+	if ( ! is_user_logged_in() ) {
+		return;
+	}
 	$css = apply_filters( 'betnero_scuro_css', array( get_theme_file_uri( 'assets/css/scuro.css' ) . '?ver=' . BETNERO_THEME_VERSION ) );
 	?>
 <script id="bn-tema-js">(function(d,css){var h=d.documentElement,K='bn_tema',pronto=false;
@@ -42,7 +46,7 @@ add_filter( 'velox_delay_js_extra_exclusions', function ( $list ) {
 
 /** Pulsante accanto alla ricerca dell'header. */
 add_filter( 'render_block_core/search', function ( $html, $block ) {
-	if ( false === strpos( isset( $block['attrs']['className'] ) ? $block['attrs']['className'] : '', 'bn-search' ) ) {
+	if ( ! is_user_logged_in() || false === strpos( isset( $block['attrs']['className'] ) ? $block['attrs']['className'] : '', 'bn-search' ) ) {
 		return $html;
 	}
 	return '<div class="bn-azioni"><button type="button" class="bn-tema" aria-label="Modalità scura" aria-pressed="false" title="Passa alla modalità scura">'

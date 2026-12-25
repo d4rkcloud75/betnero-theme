@@ -2,6 +2,10 @@
 
 
 
+## 0.11.1
+
+- Modalita' scura visibile solo agli utenti loggati, in prova. Per i visitatori la testata torna com'era nella 0.10.23.
+
 ## 0.11.0
 
 - Modalita' scura: pulsante sole/luna accanto alla ricerca. Il sito parte chiaro, la scelta resta nel browser. Il CSS scuro (assets/css/scuro.css) si scarica solo in modalita' scura ed e' generato da tools/scuro.py di betnero-core: va rigenerato a ogni modifica di theme.css.

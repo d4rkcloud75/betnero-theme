@@ -330,11 +330,12 @@
 
 /* Header mobile e tablet (0.10.1: fino a 1099px): menu a sinistra, logo al centro, cerca a destra; la ricerca si apre sotto l'header */
 @media (max-width: 1099px) {
-	.bn-header > .wp-block-group { display: grid !important; grid-template-columns: 84px 1fr 84px; align-items: center; position: static; }
+	.bn-header > .wp-block-group { display: grid !important; grid-template-columns: 44px 1fr 44px; align-items: center; position: static; }
+	.bn-header > .wp-block-group:has(.bn-tema) { grid-template-columns: 84px 1fr 84px; }
 	.bn-header .bn-nav { order: 1; justify-self: start; }
 	.bn-header .wp-block-site-logo { order: 2; justify-self: center; }
 	.bn-header .bn-azioni { order: 3; justify-self: end; gap: 4px; }
-	.bn-header .bn-search { position: static; }
+	.bn-header .bn-search { order: 3; justify-self: end; position: static; }
 	.bn-header .bn-search.wp-block-search__button-only .wp-block-search__input,
 	.bn-header .bn-search.wp-block-search__searchfield-hidden .wp-block-search__input {
 		top: calc(100% + 10px); left: 12px; right: 12px; width: auto !important; transform: none;
