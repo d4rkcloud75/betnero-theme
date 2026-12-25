@@ -1,0 +1,17 @@
+/* Modalita' scura: correzioni a mano, in coda al CSS generato. */
+html.bn-dark {
+	color-scheme: dark; background: #0A1222;
+	--wp--preset--color--primary-text: #6DB6E6; --wp--preset--color--ink: #E8EDF5; --wp--preset--color--testo: #E8EDF5;
+	--wp--preset--color--muted: #9FACC1; --wp--preset--color--line: #2B3A56; --wp--preset--color--surface: #131D31;
+}
+html.bn-dark body { background-color: #0A1222; }
+html.bn-dark .has-white-background-color { background-color: #131D31 !important; }
+html.bn-dark .has-navy-color, html.bn-dark .has-footer-color { color: #E8EDF5 !important; }
+html.bn-dark .bn-header.has-white-background-color { background-color: #0F1829 !important; }
+html.bn-dark .bn-header .wp-block-site-logo img, html.bn-dark .bn-dr-head img { content: url(../img/logo-scuro.png); }
+html.bn-dark .bn-tema { color: #F5C451; }
+/* Le classi dei blocchi usano la stessa variabile per testo e sfondo */
+html.bn-dark .has-surface-color { color: #F4F6F9 !important; }
+html.bn-dark .has-primary-text-background-color { background-color: #226FA6 !important; }
+/* Il calcolatore ha gia' colori scuri suoi: cambia solo la cornice */
+html.bn-dark .brc-widget { background: #131D31; }

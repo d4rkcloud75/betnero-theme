@@ -2,6 +2,10 @@
 
 
 
+## 0.11.0
+
+- Modalita' scura: pulsante sole/luna accanto alla ricerca. Il sito parte chiaro, la scelta resta nel browser. Il CSS scuro (assets/css/scuro.css) si scarica solo in modalita' scura ed e' generato da tools/scuro.py di betnero-core: va rigenerato a ogni modifica di theme.css.
+
 ## 0.10.23
 
 - Testata delle pagine (proposta B): molto piu' bassa, su desktop titolo e autore sulla stessa riga. Le testate con immagine restano com'erano.

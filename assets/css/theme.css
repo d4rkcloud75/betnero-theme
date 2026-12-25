@@ -330,10 +330,11 @@
 
 /* Header mobile e tablet (0.10.1: fino a 1099px): menu a sinistra, logo al centro, cerca a destra; la ricerca si apre sotto l'header */
 @media (max-width: 1099px) {
-	.bn-header > .wp-block-group { display: grid !important; grid-template-columns: 44px 1fr 44px; align-items: center; position: static; }
+	.bn-header > .wp-block-group { display: grid !important; grid-template-columns: 84px 1fr 84px; align-items: center; position: static; }
 	.bn-header .bn-nav { order: 1; justify-self: start; }
 	.bn-header .wp-block-site-logo { order: 2; justify-self: center; }
-	.bn-header .bn-search { order: 3; justify-self: end; position: static; }
+	.bn-header .bn-azioni { order: 3; justify-self: end; gap: 4px; }
+	.bn-header .bn-search { position: static; }
 	.bn-header .bn-search.wp-block-search__button-only .wp-block-search__input,
 	.bn-header .bn-search.wp-block-search__searchfield-hidden .wp-block-search__input {
 		top: calc(100% + 10px); left: 12px; right: 12px; width: auto !important; transform: none;
@@ -853,3 +854,11 @@ body .bn-ph:not(:has(.wp-block-image)) { padding-top: 12px !important; padding-b
 .bn-ph:not(:has(.wp-block-image)) h1.bn-ph-title { font-size: 22px !important; line-height: 1.25; margin: 0 !important; }
 .bn-ph:not(:has(.wp-block-image)) .bn-byline { font-size: 12px; opacity: .85; }
 .bn-ph:not(:has(.wp-block-image)) .bn-ph-lead { flex-basis: 100%; font-size: 14px; margin-top: 4px !important; }
+
+/* 0.11.0: pulsante modalita' scura accanto alla ricerca */
+.bn-azioni { display: flex; align-items: center; gap: 10px; flex: none; }
+.bn-tema { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #CFE2F1; border-radius: 50%; background: #EAF4FB; color: var(--wp--preset--color--primary-text); cursor: pointer; }
+.bn-tema:hover { border-color: var(--wp--preset--color--primary); }
+.bn-tema:focus-visible { outline: 2px solid var(--wp--preset--color--primary); outline-offset: 2px; }
+.bn-tema-sole, .bn-dark .bn-tema-luna { display: none; }
+.bn-dark .bn-tema-sole { display: block; }
