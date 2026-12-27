@@ -2,6 +2,10 @@
 
 
 
+## 0.12.0
+
+- Testata: posto per il pulsante "Schedina" di betnero-core (dalla 0.9.278), accanto alla ricerca. Sotto i 1100px il logo si sposta a sinistra, accanto al menu.
+
 ## 0.11.1
 
 - Modalita' scura visibile solo agli utenti loggati, in prova. Per i visitatori la testata torna com'era nella 0.10.23.
