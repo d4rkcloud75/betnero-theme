@@ -2,6 +2,10 @@
 
 
 
+## 0.12.1
+
+- Menu da telefono: tolta la voce doppia nelle sezioni ("Tutto su Scommesse" e "Tutte le scommesse" portavano alla stessa pagina).
+
 ## 0.12.0
 
 - Testata: posto per il pulsante "Schedina" di betnero-core (dalla 0.9.278), accanto alla ricerca. Sotto i 1100px il logo si sposta a sinistra, accanto al menu.

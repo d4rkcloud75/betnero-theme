@@ -128,6 +128,10 @@ function betnero_mobile_menu_html() {
 		$id    = 'bn-dr-sub-' . $n;
 		$secs .= '<div class="bn-dr-sec"><button type="button" class="bn-dr-it" aria-expanded="false" aria-controls="' . $id . '"><span class="bn-dr-ic">' . betnero_icon( betnero_menu_icon_for( $label ), 18 ) . '</span><span class="bn-dr-lb">' . esc_html( $label ) . '</span><span class="bn-dr-chev">' . betnero_icon( 'chev', 18 ) . '</span></button>';
 		$secs .= '<div class="bn-dr-sub" id="' . $id . '" hidden><a class="is-all" href="' . $u( $url ) . '">Tutto su ' . esc_html( $label ) . '</a>';
+		// 0.12.1 (Andrea): niente voce doppia, "Tutto su ..." porta gia' alla pagina della sezione
+		$kids = array_values( array_filter( $kids, function ( $k ) use ( $u, $url ) {
+			return $u( $k[1] ) !== $u( $url );
+		} ) );
 		$cut = count( $kids ) > 6 ? 5 : 99; // se avanza una sola voce, si mostrano tutte
 		foreach ( $kids as $i => $k ) {
 			$secs .= '<a href="' . $u( $k[1] ) . '"' . ( $i >= $cut ? ' class="is-more" hidden' : '' ) . '>' . esc_html( $k[0] ) . '</a>';
@@ -177,10 +181,10 @@ add_action( 'rest_api_init', function () {
 		'methods'             => 'GET',
 		'permission_callback' => '__return_true',
 		'callback'            => function () {
-			$html = get_transient( 'betnero_pannello_v1' );
+			$html = get_transient( 'betnero_pannello_v2' );
 			if ( false === $html ) {
 				$html = betnero_mobile_menu_html();
-				set_transient( 'betnero_pannello_v1', $html, HOUR_IN_SECONDS );
+				set_transient( 'betnero_pannello_v2', $html, HOUR_IN_SECONDS );
 			}
 			$res = new WP_REST_Response( array( 'html' => $html ) );
 			$res->header( 'Cache-Control', 'public, max-age=600' );
@@ -193,7 +197,7 @@ add_action( 'rest_api_init', function () {
 // Il pannello cambia con il menu, gli operatori e il mese: si rigenera quando cambiano.
 foreach ( array( 'save_post', 'deleted_post', 'customize_save_after', 'update_option_bnc_toplist', 'wp_update_nav_menu' ) as $hook ) {
 	add_action( $hook, function () {
-		delete_transient( 'betnero_pannello_v1' );
+		delete_transient( 'betnero_pannello_v2' );
 	} );
 }
 
