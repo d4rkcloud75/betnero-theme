@@ -2,6 +2,10 @@
 
 
 
+## 0.12.2
+
+- Da telefono un link piu' largo dello schermo (Casino) allargava la pagina: banner dei cookie e barra in basso uscivano dallo schermo.
+
 ## 0.12.1
 
 - Menu da telefono: tolta la voce doppia nelle sezioni ("Tutto su Scommesse" e "Tutte le scommesse" portavano alla stessa pagina).

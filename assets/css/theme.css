@@ -125,6 +125,9 @@
 .bn-sec-head p:not(.bn-eyebrow):not(.bn-more) { margin: 8px 0 0; color: var(--wp--preset--color--muted); max-width: 620px; }
 .bn-more { margin: 0 !important; font-weight: 700; white-space: nowrap; }
 .bn-more a { text-decoration: none; }
+/* 0.12.2: da telefono un elemento piu' largo dello schermo allarga la pagina e porta fuori banner e barra in basso */
+html { overflow-x: clip; }
+@media (max-width: 600px) { .bn-more { white-space: normal; } }
 .bn-more a::after { content: " \2192"; }
 
 /* Hero della home: sfumatura dal blu chiaro al blu scuro del logo */
