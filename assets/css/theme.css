@@ -218,6 +218,24 @@ html { overflow-x: clip; }
 .bn-footer .has-ink-color a, .bn-footer .has-muted-color a { color: #8CC4EA; }
 .bn-footer hr.wp-block-separator { background-color: rgba(255,255,255,.1) !important; color: rgba(255,255,255,.1) !important; border-color: rgba(255,255,255,.1) !important; }
 
+/* 0.12.3 (Andrea): barra con i loghi (ADM, 18+, Gioco Responsabile) e l'avviso 18+. Solo stili: il footer in uso e' quello salvato nell'editor. */
+.bn-footer-notes:has(> .wp-block-columns) { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 28px; align-items: center; max-width: 1000px !important; margin-inline: auto !important; padding-inline: 0 !important; }
+.bn-footer-notes:has(> .wp-block-columns)::before { content: ""; grid-area: 1 / 1 / 2 / -1; align-self: stretch; background: #14213A; border: 1px solid #26375A; border-radius: 14px; }
+.bn-footer-notes:has(> .wp-block-columns) > * { grid-column: 1 / -1; max-width: none !important; margin: 0 !important; }
+.bn-footer-notes > .wp-block-columns { grid-area: 1 / 1; display: flex; flex-wrap: nowrap !important; align-items: center !important; gap: 22px; padding: 16px 0 16px 24px; }
+.bn-footer-notes > .wp-block-columns > .wp-block-column { flex: 0 0 auto !important; width: auto; }
+.bn-footer-notes > .wp-block-columns figure { margin: 0 !important; }
+.bn-footer-notes > .wp-block-columns a { display: block; }
+.bn-footer-notes > .wp-block-columns img { display: block; width: auto !important; height: 30px !important; }
+.bn-footer-notes:has(> .wp-block-columns) > p:first-child { grid-area: 1 / 2; padding: 16px 24px 16px 0; text-align: left; }
+@media (max-width: 781px) {
+	.bn-footer-notes:has(> .wp-block-columns) { grid-template-columns: minmax(0, 1fr); }
+	.bn-footer-notes:has(> .wp-block-columns)::before { grid-area: 1 / 1 / 3 / -1; }
+	.bn-footer-notes > .wp-block-columns { justify-content: center; gap: 18px; padding: 18px 12px 0; }
+	.bn-footer-notes > .wp-block-columns img { height: 26px !important; }
+	.bn-footer-notes:has(> .wp-block-columns) > p:first-child { grid-area: 2 / 1; padding: 0 16px 18px; text-align: center; }
+}
+
 @media (max-width: 781px) {
 	.bn-hh-cols > .wp-block-column { flex-basis: 100% !important; }
 	.bn-steps, .bn-authors { flex-wrap: wrap !important; }

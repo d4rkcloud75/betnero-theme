@@ -99,6 +99,7 @@ html.bn-dark .bn-footer .has-ink-color{color:#E6ECF5 !important}
 html.bn-dark .bn-footer .has-muted-color{color:#9FACC1 !important}
 html.bn-dark .bn-footer .has-ink-color a,html.bn-dark .bn-footer .has-muted-color a{color:#8CC4EA}
 html.bn-dark .bn-footer hr.wp-block-separator{background-color:rgba(255,255,255,.1) !important;color:rgba(255,255,255,.1) !important;border-color:rgba(255,255,255,.1) !important}
+html.bn-dark .bn-footer-notes:has(> .wp-block-columns)::before{background:#14213A;border:1px solid #26375A}
 html.bn-dark .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link,html.bn-dark .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover{color:#fff !important}
 html.bn-dark .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover{background:#2F7FB6}
 html.bn-dark .bn-hh h1.bn-hh-title em{color:#fff}

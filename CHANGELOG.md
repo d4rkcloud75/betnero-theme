@@ -2,6 +2,10 @@
 
 
 
+## 0.12.3
+
+- Footer: loghi ADM, 18+ e Gioco Responsabile in una barra unica con l'avviso sul gioco vietato ai minori (richiesta di Andrea). Vale anche per il footer modificato dall'editor.
+
 ## 0.12.2
 
 - Da telefono un link piu' largo dello schermo (Casino) allargava la pagina: banner dei cookie e barra in basso uscivano dallo schermo.
