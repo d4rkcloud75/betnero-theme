@@ -2,6 +2,10 @@
 
 
 
+## 0.12.6
+
+- Modalità scura: le tendine del menu erano bianche con il testo chiaro, ora sono scure.
+
 ## 0.12.5
 
 - Nuova home: la riga dei campionati ora la scrive il Radar (core 0.9.315).

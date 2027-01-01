@@ -284,6 +284,9 @@ html.bn-dark .has-white-background-color { background-color: #131D31 !important;
 html.bn-dark .has-navy-color, html.bn-dark .has-footer-color { color: #E8EDF5 !important; }
 html.bn-dark .bn-header.has-white-background-color { background-color: #0F1829 !important; }
 html.bn-dark .bn-header .wp-block-site-logo img, html.bn-dark .bn-dr-head img { content: url(../img/logo-scuro.png); }
+/* 0.12.6: lo sfondo bianco delle tendine arriva da WordPress, non dal tema. */
+html.bn-dark .bn-nav .wp-block-navigation__submenu-container { background-color: #131D31; }
+html.bn-dark .bn-nav .wp-block-navigation__submenu-container .wp-block-navigation-item__content:hover { color: #6DB6E6; }
 html.bn-dark .bn-tema { color: #F5C451; }
 /* Le classi dei blocchi usano la stessa variabile per testo e sfondo */
 html.bn-dark .has-surface-color { color: #F4F6F9 !important; }
