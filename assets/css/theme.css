@@ -888,6 +888,8 @@ body .bn-ph:not(:has(.wp-block-image)) { padding-top: 12px !important; padding-b
 .bn-tema:focus-visible { outline: 2px solid var(--wp--preset--color--primary); outline-offset: 2px; }
 .bn-tema-sole, .bn-dark .bn-tema-luna { display: none; }
 .bn-dark .bn-tema-sole { display: block; }
+/* 0.12.7: con la luna il menu va a capo sotto i 1150px: spazi piu' stretti. */
+@media (min-width: 1100px) and (max-width: 1199px) { .bn-nav .wp-block-navigation__container { gap: 12px; } }
 
 /* ==========================================================
    0.12.4: nuova home (classi bn-hn*, nel contenuto della pagina)

@@ -1,7 +1,7 @@
 <?php
 /**
  * Modalita' scura (0.11.0): pulsante sole/luna accanto alla ricerca.
- * 0.11.1: solo per gli utenti loggati, in prova; per aprirla a tutti togliere i due controlli is_user_logged_in().
+ * 0.12.7: per tutti i visitatori (dalla 0.11.1 era solo per gli utenti loggati, in prova).
  * Il sito parte sempre chiaro; la scelta resta nel browser (localStorage "bn_tema").
  * I CSS scuri li scarica solo chi usa lo scuro. Si generano con tools/scuro.py di betnero-core.
  *
@@ -18,9 +18,6 @@ if ( ! defined( 'ABSPATH' ) ) {
  * di stile deve bloccare il disegno della pagina in tutti i browser.
  */
 add_action( 'wp_head', function () {
-	if ( ! is_user_logged_in() ) {
-		return;
-	}
 	$css = apply_filters( 'betnero_scuro_css', array( get_theme_file_uri( 'assets/css/scuro.css' ) . '?ver=' . BETNERO_THEME_VERSION ) );
 	?>
 <script id="bn-tema-js">(function(d,css){var h=d.documentElement,K='bn_tema',pronto=false;
@@ -50,11 +47,9 @@ add_filter( 'render_block_core/search', function ( $html, $block ) {
 		return $html;
 	}
 	$b = apply_filters( 'betnero_azioni', '' );
-	if ( is_user_logged_in() ) {
-		$b .= '<button type="button" class="bn-tema" aria-label="Modalità scura" aria-pressed="false" title="Passa alla modalità scura">'
-			. '<svg class="bn-tema-luna" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>'
-			. '<svg class="bn-tema-sole" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
-			. '</button>';
-	}
-	return '' === $b ? $html : '<div class="bn-azioni">' . $b . $html . '</div>';
+	$b .= '<button type="button" class="bn-tema" aria-label="Modalità scura" aria-pressed="false" title="Passa alla modalità scura">'
+		. '<svg class="bn-tema-luna" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>'
+		. '<svg class="bn-tema-sole" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+		. '</button>';
+	return '<div class="bn-azioni">' . $b . $html . '</div>';
 }, 10, 2 );

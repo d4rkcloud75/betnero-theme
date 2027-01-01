@@ -2,6 +2,11 @@
 
 
 
+## 0.12.7
+
+- Modalità scura per tutti i visitatori: il pulsante con la luna non è più solo per i loggati. Il sito parte sempre chiaro.
+- Modalità scura: corretti i riquadri chiari con testo illeggibile (pagine delle slot, Chi siamo, test slot, infografica, una tabella e alcuni articoli).
+
 ## 0.12.6
 
 - Modalità scura: le tendine del menu erano bianche con il testo chiaro, ora sono scure.

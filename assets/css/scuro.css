@@ -287,6 +287,14 @@ html.bn-dark .bn-header .wp-block-site-logo img, html.bn-dark .bn-dr-head img { 
 /* 0.12.6: lo sfondo bianco delle tendine arriva da WordPress, non dal tema. */
 html.bn-dark .bn-nav .wp-block-navigation__submenu-container { background-color: #131D31; }
 html.bn-dark .bn-nav .wp-block-navigation__submenu-container .wp-block-navigation-item__content:hover { color: #6DB6E6; }
+/* 0.12.7: blocchi con i colori messi a mano nell'editor (riquadri, Gutenkit, tabella a strisce, infografica). Lo sfondo chiaro diventa quello delle schede. */
+html.bn-dark .bn-box.has-background, html.bn-dark .gkit-box-body, html.bn-dark .gkit-accordion .gkit-card-header > .gkit-btn-link, html.bn-dark .wp-block-gutenkit-container { background: #131D31 !important; }
+html.bn-dark .wp-block-table.is-style-stripes tbody tr:nth-child(odd) { background-color: #131D31; }
+html.bn-dark .bn-main .has-black-color, html.bn-dark .bn-main .has-black-color strong, html.bn-dark .gkit-heading-title, html.bn-dark .gkit-info-box-title, html.bn-dark .gkit-info-box-title a, html.bn-dark .gkit-progress-bar-content, html.bn-dark .gkit-progress-bar__label, html.bn-dark .gkit-adv-paragraph-text, html.bn-dark .gkit-adv-paragraph-text a { color: #E8EDF5 !important; }
+html.bn-dark .wrap:has(.fact-row) { --ink: #E8EDF5; --ink-soft: #9FACC1; --card: #131D31; --line: #2B3A56; --blue: #6DB6E6; --blue-soft: #1C2942; --green: #8CC487; --green-soft: #17291F; --amber: #E5AE57; --amber-soft: #2E2413; --coral: #E88D78; --coral-soft: #32201D; }
+html.bn-dark .wrap .closing { --blue: #1F4E5F; }
+html.bn-dark .wp-block-gutenkit-heading .gkit-heading-description, html.bn-dark .wp-block-gutenkit-heading p { color: #9FACC1 !important; }
+html.bn-dark .gkit-accordion .gkit-btn-link svg, html.bn-dark .gkit-accordion .gkit-btn-link i { color: #9FACC1 !important; fill: currentColor !important; }
 html.bn-dark .bn-tema { color: #F5C451; }
 /* Le classi dei blocchi usano la stessa variabile per testo e sfondo */
 html.bn-dark .has-surface-color { color: #F4F6F9 !important; }
