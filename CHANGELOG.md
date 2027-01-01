@@ -2,6 +2,10 @@
 
 
 
+## 0.12.8
+
+- Nuova home: testata blu con il podio, come nella versione precedente. Gli stili della testata chiara restano, per poter tornare indietro.
+
 ## 0.12.7
 
 - Modalità scura per tutti i visitatori: il pulsante con la luna non è più solo per i loggati. Il sito parte sempre chiaro.

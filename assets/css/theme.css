@@ -894,13 +894,19 @@ body .bn-ph:not(:has(.wp-block-image)) { padding-top: 12px !important; padding-b
 /* ==========================================================
    0.12.4: nuova home (classi bn-hn*, nel contenuto della pagina)
    ========================================================== */
-.bn-main-page:has(.bn-hn-hero) { padding-top: 0 !important; background: #F8FAFD; }
+.bn-main-page:has(.bn-hn) { padding-top: 0 !important; background: #F8FAFD; }
 .bn-hn-hero { background: linear-gradient(180deg, #EAF3FB, #F8FAFD); border-bottom: 1px solid var(--wp--preset--color--line); padding: 40px 20px 34px; margin-top: 0 !important; text-align: center; }
 .bn-hn-hero h1 { color: var(--wp--preset--color--navy); font-size: clamp(27px, 3.6vw, 42px) !important; line-height: 1.14; letter-spacing: -.015em; margin: 0 auto 12px !important; }
 .bn-hn-hero p { color: var(--wp--preset--color--muted); max-width: 680px !important; margin: 0 auto 16px !important; line-height: 1.55; }
 .bn-hn-hero p.bn-hn-pill { width: fit-content; background: #fff; border: 1px solid var(--wp--preset--color--line); border-radius: 999px; padding: 7px 14px; margin-bottom: 0 !important; font-size: 13px; font-weight: 600; color: var(--wp--preset--color--ink); }
 .bn-hn-pill::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #13834A; margin-right: 8px; }
-.bn-main-page:has(.bn-hn-hero) + footer, .bn-main-page:has(.bn-hn-hero) + footer > .bn-footer { margin-top: 0 !important; }
+.bn-main-page:has(.bn-hn) + footer, .bn-main-page:has(.bn-hn) + footer > .bn-footer { margin-top: 0 !important; }
+/* 0.12.8: testata blu con il podio, come nella home precedente */
+.bn-hh-home .bn-hh-cols { align-items: center !important; }
+.bn-hh-home h1.bn-hh-title { font-size: clamp(25px, 2.9vw, 37px) !important; text-wrap: balance; margin-bottom: 10px !important; }
+.bn-hh-home .bn-hh-lead { font-size: 16px !important; max-width: 640px !important; }
+.bn-hh-home p.bn-hn-pill { width: fit-content; background: #fff; border-radius: 999px; padding: 7px 14px; margin: 0 !important; font-size: 13px; font-weight: 600; color: #0A1222; }
+@media (max-width: 781px) { .bn-hh-home .bn-hh-lead { font-size: 15px !important; } }
 .bn-hn { margin-top: 0 !important; padding-bottom: 44px; }
 .bn-hn > .bn-sec { padding-top: 36px; margin: 0 !important; }
 .bn-hn-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin: 0 0 14px; }

@@ -27,7 +27,8 @@ html.bn-dark .has-primary-text-background-color { background-color: #226FA6 !imp
 /* Il calcolatore ha gia' colori scuri suoi: cambia solo la cornice */
 html.bn-dark .brc-widget { background: #131D31; }
 /* 0.12.4: nuova home */
-html.bn-dark .bn-main-page:has(.bn-hn-hero) { background: #0A1222; }
+html.bn-dark .bn-hh-home p.bn-hn-pill { background: #fff; color: #0A1222; }
+html.bn-dark .bn-main-page:has(.bn-hn) { background: #0A1222; }
 html.bn-dark .bn-hn-hero { background: linear-gradient(180deg, #14213A, #0A1222); }
 html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link, html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover { background: #fff; color: #02507F !important; }
 html.bn-dark .bn-hn .bn-band .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link { background: #0F4F80; }

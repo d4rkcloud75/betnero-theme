@@ -7,18 +7,26 @@
  * Viewport Width: 1280
  */
 ?>
-<!-- wp:group {"align":"full","className":"bn-hn-hero","layout":{"type":"constrained","contentSize":"760px"}} -->
-<div class="wp-block-group alignfull bn-hn-hero"><!-- wp:heading {"level":1,"anchor":"h-casino-e-bookmaker-adm-confrontati-da-chi-ci-ha-giocato"} -->
-<h1 id="h-casino-e-bookmaker-adm-confrontati-da-chi-ci-ha-giocato" class="wp-block-heading">Casinò e Bookmaker ADM, confrontati da chi ci ha giocato.</h1>
+<!-- wp:group {"align":"full","className":"bn-hh bn-hh-compact bn-hh-home","style":{"spacing":{"padding":{"top":"28px","bottom":"30px","left":"20px","right":"20px"}}},"gradient":"hero","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull bn-hh bn-hh-compact bn-hh-home has-hero-gradient-background has-background" style="padding-top:28px;padding-right:20px;padding-bottom:30px;padding-left:20px"><!-- wp:columns {"className":"bn-hh-cols"} -->
+<div class="wp-block-columns bn-hh-cols"><!-- wp:column {"width":"62%"} -->
+<div class="wp-block-column" style="flex-basis:62%"><!-- wp:heading {"level":1,"className":"bn-hh-title","anchor":"h-casino-e-bookmaker-adm-confrontati-da-chi-ci-ha-giocato"} -->
+<h1 id="h-casino-e-bookmaker-adm-confrontati-da-chi-ci-ha-giocato" class="wp-block-heading bn-hh-title">Casinò e Bookmaker ADM, confrontati da chi ci ha giocato.</h1>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
-<p>Dopo anni di esperienza come operatore di gioco con licenza, oggi Betnero offre il suo punto di vista e strumenti unici ed originali per orientarsi nel mondo del gioco online legale in Italia</p>
+<!-- wp:paragraph {"className":"bn-hh-lead"} -->
+<p class="bn-hh-lead">Dopo anni di esperienza come operatore di gioco con licenza, oggi Betnero offre il suo punto di vista e strumenti unici ed originali per orientarsi nel mondo del gioco online legale in Italia</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"bn-hn-pill"} -->
 <p class="bn-hn-pill">Solo operatori con concessione ADM · 18+</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"38%"} -->
+<div class="wp-block-column" style="flex-basis:38%"><!-- wp:betnero/podio /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"bn-hn","layout":{"type":"default"}} -->
