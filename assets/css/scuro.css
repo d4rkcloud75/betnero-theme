@@ -253,6 +253,27 @@ html.bn-dark .wp-block-post-content h1 span[style*="color"],html.bn-dark .wp-blo
 html.bn-dark .bn-tema{border:1px solid #2B3A56;background:#1C2942;color:#78B6E3}
 html.bn-dark .bn-tema:hover{border-color:#3C95D1}
 html.bn-dark .bn-tema:focus-visible{outline:2px solid #3C95D1}
+html.bn-dark .bn-main-page:has(.bn-hn-hero){background:#1C2942}
+html.bn-dark .bn-hn-hero{background:linear-gradient(180deg, #1C2942, #1C2942);border-bottom:1px solid #2B3A56}
+html.bn-dark .bn-hn-hero h1{color:#E8EDF5}
+html.bn-dark .bn-hn-hero p{color:#9FACC1}
+html.bn-dark .bn-hn-hero p.bn-hn-pill{background:#131D31;border:1px solid #2B3A56;color:#E8EDF5}
+html.bn-dark .bn-hn-pill::before{background:#13834A}
+html.bn-dark .bn-hn-head h2{color:#E8EDF5}
+html.bn-dark .bn-hn-box{background:#131D31;border:1px solid #2B3A56}
+html.bn-dark .bn-hn-box h3{color:#E8EDF5}
+html.bn-dark .bn-hn-box > p{color:#9FACC1}
+html.bn-dark .bn-hn-lg a{background:#1C2942;color:#78B6E3}
+html.bn-dark .bn-hn-calc{background:linear-gradient(160deg, #0473B8, #024F80)}
+html.bn-dark .bn-hn-calc h3{color:#fff !important}
+html.bn-dark .bn-hn-calc p{color:#E3F0FA}
+html.bn-dark .bn-hn-calc p.bn-eyebrow{background:rgba(255,255,255,.16);color:#fff}
+html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link,html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover{background:#131D31;color:#6CBEEF !important}
+html.bn-dark .bn-hn-calc .bn-gauge{background:rgba(2,36,60,.35)}
+html.bn-dark .bn-hn-calc .bn-gauge .row{color:#E3F0FA}
+html.bn-dark .bn-hn-calc .bn-gauge small{color:#C5DDEF}
+html.bn-dark .bn-hn .bn-author{background:#131D31;border:1px solid #2B3A56}
+html.bn-dark .bn-hn-tutte > summary{background:#131D31;border:1px solid #2B3A56;color:#E8EDF5}
 /* Modalita' scura: correzioni a mano, in coda al CSS generato. */
 html.bn-dark {
 	color-scheme: dark; background: #0A1222;
@@ -270,3 +291,8 @@ html.bn-dark .has-surface-color { color: #F4F6F9 !important; }
 html.bn-dark .has-primary-text-background-color { background-color: #226FA6 !important; }
 /* Il calcolatore ha gia' colori scuri suoi: cambia solo la cornice */
 html.bn-dark .brc-widget { background: #131D31; }
+/* 0.12.4: nuova home */
+html.bn-dark .bn-main-page:has(.bn-hn-hero) { background: #0A1222; }
+html.bn-dark .bn-hn-hero { background: linear-gradient(180deg, #14213A, #0A1222); }
+html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link, html.bn-dark .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover { background: #fff; color: #02507F !important; }
+html.bn-dark .bn-hn .bn-band .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link { background: #0F4F80; }

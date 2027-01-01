@@ -888,3 +888,77 @@ body .bn-ph:not(:has(.wp-block-image)) { padding-top: 12px !important; padding-b
 .bn-tema:focus-visible { outline: 2px solid var(--wp--preset--color--primary); outline-offset: 2px; }
 .bn-tema-sole, .bn-dark .bn-tema-luna { display: none; }
 .bn-dark .bn-tema-sole { display: block; }
+
+/* ==========================================================
+   0.12.4: nuova home (classi bn-hn*, nel contenuto della pagina)
+   ========================================================== */
+.bn-main-page:has(.bn-hn-hero) { padding-top: 0 !important; background: #F8FAFD; }
+.bn-hn-hero { background: linear-gradient(180deg, #EAF3FB, #F8FAFD); border-bottom: 1px solid var(--wp--preset--color--line); padding: 40px 20px 34px; margin-top: 0 !important; text-align: center; }
+.bn-hn-hero h1 { color: var(--wp--preset--color--navy); font-size: clamp(27px, 3.6vw, 42px) !important; line-height: 1.14; letter-spacing: -.015em; margin: 0 auto 12px !important; }
+.bn-hn-hero p { color: var(--wp--preset--color--muted); max-width: 680px !important; margin: 0 auto 16px !important; line-height: 1.55; }
+.bn-hn-hero p.bn-hn-pill { width: fit-content; background: #fff; border: 1px solid var(--wp--preset--color--line); border-radius: 999px; padding: 7px 14px; margin-bottom: 0 !important; font-size: 13px; font-weight: 600; color: var(--wp--preset--color--ink); }
+.bn-hn-pill::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #13834A; margin-right: 8px; }
+.bn-main-page:has(.bn-hn-hero) + footer, .bn-main-page:has(.bn-hn-hero) + footer > .bn-footer { margin-top: 0 !important; }
+.bn-hn { margin-top: 0 !important; padding-bottom: 44px; }
+.bn-hn > .bn-sec { padding-top: 36px; margin: 0 !important; }
+.bn-hn-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin: 0 0 14px; }
+.bn-hn-head > * { margin: 0 !important; }
+.bn-hn-head h2 { font-size: clamp(20px, 2.1vw, 25px) !important; line-height: 1.25; letter-spacing: -.01em; color: var(--wp--preset--color--navy); }
+.bn-hn-head .bn-more { flex: none; font-size: 14px; }
+.bn-hn-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.bn-hn-2 > * { margin: 0 !important; }
+.bn-hn-box, .bn-hn-calc { display: flex; flex-direction: column; min-width: 0; border-radius: 16px; padding: 20px; box-sizing: border-box; }
+.bn-hn-box { background: #fff; border: 1px solid var(--wp--preset--color--line); }
+.bn-hn-box h3 { font-size: 18px !important; line-height: 1.3; margin: 0 0 6px !important; color: var(--wp--preset--color--navy); }
+.bn-hn-box > p { font-size: 14px; line-height: 1.5; color: var(--wp--preset--color--muted); margin: 0 0 12px; }
+.bn-hn-box > p.bn-hn-lg { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-bottom: 6px; }
+.bn-hn-lg a { flex: none; background: #EAF4FB; color: var(--wp--preset--color--primary-text); font-size: 12.5px; font-weight: 700; line-height: 1.5; border-radius: 999px; padding: 8px 12px; text-decoration: none; }
+.bn-hn-box > .bnq-live, .bn-hn .bn-card2-body, .bn-hn .bn-author > .wp-block-group, .bn-hn .is-style-bn-faq > p:first-of-type { margin-block-start: 0; }
+.bn-hn-box > .bn-more { margin: auto 0 0 !important; padding-top: 12px; }
+.bn-hn-calc { background: linear-gradient(160deg, #0473B8, #024F80); padding: 24px; }
+.bn-hn-calc h3 { color: #fff !important; font-size: 21px !important; line-height: 1.3; margin: 10px 0 8px !important; }
+.bn-hn-calc p { color: #E3F0FA; font-size: 14.5px; line-height: 1.5; margin: 0 0 14px; }
+.bn-hn-calc p.bn-eyebrow { align-self: flex-start; background: rgba(255,255,255,.16); color: #fff; border-radius: 999px; font-size: 12px; letter-spacing: 0; text-transform: none; line-height: 1.5; padding: 4px 11px; margin: 0; }
+.bn-hn-calc .wp-block-buttons { gap: 8px; margin: 0 0 18px; }
+.bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link, .bn-hn-calc .wp-block-button:not(.bn-btn-ghost) .wp-block-button__link:hover { background: #fff; color: #02507F !important; }
+.bn-hn-calc .bn-gauge { margin-top: auto; padding: 16px 18px; background: rgba(2,36,60,.35); }
+.bn-hn-calc .bn-gauge .row { color: #E3F0FA; margin: 9px 0 5px; }
+.bn-hn-calc .bn-gauge small { color: #C5DDEF; }
+.bn-hn .bn-cards2 { gap: 14px !important; margin: 0; }
+.bn-hn .bn-cards2 > li { display: flex; }
+.bn-hn .bn-card2 { border-radius: 14px; width: 100%; }
+.bn-hn .bn-card2-body { padding: 0 14px !important; gap: 5px; }
+.bn-hn .bn-card2-body > * { margin-block-start: 0; }
+.bn-hn .bn-card2 .bn-tag { margin-top: 10px !important; }
+.bn-hn .bn-card2 .wp-block-post-title { font-size: 15px !important; }
+.bn-hn .bn-steps, .bn-hn .bn-authors { gap: 14px !important; margin: 0 !important; }
+.bn-hn .bn-step { border-radius: 14px; padding: 16px !important; }
+.bn-hn .bn-step h3 { font-size: 16px !important; }
+.bn-hn .bn-step p { font-size: 13.5px; line-height: 1.5; }
+.bn-hn .bn-authors { margin-top: 14px !important; }
+.bn-hn .bn-author { background: #fff; border: 1px solid var(--wp--preset--color--line); }
+.bn-hn-tutte { margin-top: 14px; }
+.bn-hn-tutte > summary { list-style: none; width: fit-content; margin: 0 auto; background: #fff; border: 1px solid #C9D6E5; border-radius: 10px; padding: 11px 22px; font-weight: 700; font-size: 14.5px; color: var(--wp--preset--color--navy); cursor: pointer; }
+.bn-hn-tutte > summary::-webkit-details-marker { display: none; }
+.bn-hn-tutte[open] > summary { margin-bottom: 14px; }
+.bn-hn .is-style-bn-faq { margin: 0 0 8px; }
+.bn-hn .bn-band { padding: 26px 28px !important; border-radius: 16px; margin: 0; }
+.bn-hn .bn-band h2 { font-size: 22px !important; }
+.bn-hn .bn-band p { font-size: 14.5px; }
+.bn-hn .bn-band figure { width: 100%; margin: 0; text-align: center; }
+.bn-hn .bn-band img { display: block; width: auto; max-height: 230px; margin: auto; }
+.bn-hn .bn-band .wp-block-buttons { gap: 8px; }
+.bn-hn .bn-band .wp-block-button__link { padding: 10px 14px; font-size: 13.5px; }
+@media (max-width: 781px) {
+	.bn-hn-hero { padding: 26px 16px 22px; }
+	.bn-hn-hero p { font-size: 15px; }
+	.bn-hn > .bn-sec { padding-top: 28px; }
+	.bn-hn-2 { grid-template-columns: minmax(0, 1fr); }
+	.bn-hn-box { padding: 16px; }
+	.bn-hn .bn-steps { display: grid !important; grid-template-columns: 1fr 1fr; gap: 10px !important; }
+	.bn-hn .bn-step { padding: 13px !important; }
+	.bn-hn .bn-step::before { margin-bottom: 8px; }
+	.bn-hn .bn-step h3 { font-size: 14.5px !important; }
+	.bn-hn .bn-step p { font-size: 13px; }
+	.bn-hn .bn-band { padding: 20px 18px !important; }
+}

@@ -2,6 +2,10 @@
 
 
 
+## 0.12.4
+
+- Stili e modello a blocchi della nuova home (classi bn-hn), chiaro e scuro. La home in uso non cambia finche' non si sostituisce il contenuto della pagina.
+
 ## 0.12.3
 
 - Footer: loghi ADM, 18+ e Gioco Responsabile in una barra unica con l'avviso sul gioco vietato ai minori (richiesta di Andrea). Vale anche per il footer modificato dall'editor.
