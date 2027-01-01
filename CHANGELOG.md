@@ -2,6 +2,10 @@
 
 
 
+## 0.12.5
+
+- Nuova home: la riga dei campionati ora la scrive il Radar (core 0.9.315).
+
 ## 0.12.4
 
 - Stili e modello a blocchi della nuova home (classi bn-hn), chiaro e scuro. La home in uso non cambia finche' non si sostituisce il contenuto della pagina.

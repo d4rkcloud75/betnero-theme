@@ -43,10 +43,6 @@
 <p>Dove si muovono le quote di Serie A e coppe rispetto all’apertura. Con il + le metti in schedina.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"className":"bn-hn-lg"} -->
-<p class="bn-hn-lg"><a href="/scommesse-sportive/calcio/serie-a.html">Serie A</a> <a href="/scommesse-sportive/calcio/champions-league.html">Champions League</a> <a href="/scommesse-sportive/calcio/premier-league.html">Premier League</a> <a href="/scommesse-sportive/calcio/liga.html">LaLiga</a> <a href="/scommesse-sportive/calcio.html">Tutti</a></p>
-<!-- /wp:paragraph -->
-
 <!-- wp:betnero/radar {"campionato":"tutti","limite":6,"faq":false,"compatto":true} /-->
 
 <!-- wp:paragraph {"className":"bn-more"} -->
